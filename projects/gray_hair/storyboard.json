@@ -1,0 +1,253 @@
+{
+  "topic": "Tóc bạc",
+  "slug": "gray_hair",
+  "mechanism": "gray_hair",
+  "caption": "Vì sao tóc bạc? #khoahoc #8bit #tocbac #suckhoe #giaitri",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 28.0,
+  "audio": {
+    "bgm_mood": "curious",
+    "bgm_file": null,
+    "bgm_volume": 0.85,
+    "sfx_volume": 1.0
+  },
+  "assets": {
+    "macro_clean": "frames/macro_clean.png",
+    "micro_clean": "frames/micro_clean.png"
+  },
+  "macro_config": {
+    "target_xy": [
+      135,
+      300
+    ],
+    "actor": "gray_hair",
+    "zoom_target_norm": [
+      0.5,
+      0.625
+    ]
+  },
+  "micro_config": {
+    "epidermis_y": 110,
+    "follicle_x": 175,
+    "bulb_y": 352
+  },
+  "hud_events": [
+    {
+      "start": 4.2,
+      "end": 9.4,
+      "icon": "PLAY",
+      "text": "TUỔI 20"
+    },
+    {
+      "start": 9.6,
+      "end": 14.9,
+      "icon": "FF",
+      "text": "TUỔI 35"
+    },
+    {
+      "start": 15.1,
+      "end": 20.4,
+      "icon": "FF",
+      "text": "TUỔI 45"
+    },
+    {
+      "start": 20.6,
+      "end": 24.4,
+      "icon": "FF",
+      "text": "TUỔI 50"
+    }
+  ],
+  "callouts": [
+    {
+      "start": 1.0,
+      "end": 3.4,
+      "text": "SỢI TÓC BẠC ĐẦU TIÊN",
+      "anchor": [
+        0.46,
+        0.375
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 22
+    },
+    {
+      "start": 4.5,
+      "end": 6.9,
+      "text": "NANG TÓC",
+      "anchor": [
+        0.596,
+        0.604
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "text": "TẾ BÀO SẮC TỐ",
+      "anchor": [
+        0.593,
+        0.717
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 10.0,
+      "end": 12.4,
+      "text": "MELANIN NHUỘM TÓC",
+      "anchor": [
+        0.637,
+        0.625
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 12.5,
+      "end": 14.8,
+      "text": "H2O2 TÍCH TỤ",
+      "anchor": [
+        0.509,
+        0.641
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 15.6,
+      "end": 20.2,
+      "text": "TẾ BÀO SẮC TỐ CHẾT",
+      "anchor": [
+        0.672,
+        0.742
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 20.7,
+      "end": 24.2,
+      "text": "TÓC MỌC RA TRẮNG",
+      "anchor": [
+        0.637,
+        0.417
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 25.3,
+      "end": 27.8,
+      "text": "TÓC BẠC",
+      "anchor": [
+        0.46,
+        0.375
+      ],
+      "label_pos": [
+        0.3,
+        0.08
+      ],
+      "type_speed": 18
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 0.3,
+      "type": "swell",
+      "duration": 1.5
+    },
+    {
+      "time": 1.6,
+      "type": "sting",
+      "duration": 0.25
+    },
+    {
+      "time": 3.8,
+      "type": "zoom_in",
+      "duration": 0.45
+    },
+    {
+      "time": 4.5,
+      "type": "typewriter",
+      "duration": 0.6
+    },
+    {
+      "time": 5.2,
+      "type": "pump",
+      "duration": 4.0
+    },
+    {
+      "time": 9.6,
+      "type": "swell",
+      "duration": 1.8
+    },
+    {
+      "time": 10.0,
+      "type": "typewriter",
+      "duration": 0.7
+    },
+    {
+      "time": 12.5,
+      "type": "typewriter",
+      "duration": 0.6
+    },
+    {
+      "time": 15.6,
+      "type": "bonk",
+      "duration": 0.2
+    },
+    {
+      "time": 16.2,
+      "type": "bonk",
+      "duration": 0.2
+    },
+    {
+      "time": 16.8,
+      "type": "bonk",
+      "duration": 0.2
+    },
+    {
+      "time": 17.4,
+      "type": "bonk",
+      "duration": 0.2
+    },
+    {
+      "time": 20.7,
+      "type": "drain",
+      "duration": 3.0
+    },
+    {
+      "time": 24.1,
+      "type": "zoom_out",
+      "duration": 0.45
+    },
+    {
+      "time": 25.3,
+      "type": "healed_chime",
+      "duration": 1.5
+    }
+  ]
+}

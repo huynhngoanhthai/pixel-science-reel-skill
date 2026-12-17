@@ -1,0 +1,505 @@
+{
+  "topic": "Bệnh máu trắng",
+  "slug": "leukemia",
+  "mechanism": "leukemia",
+  "caption": "Bệnh máu trắng (bạch cầu cấp) hình thành và được điều trị thế nào? Một lỗi ADN trong tủy xương làm bạch cầu non nhân lên mất kiểm soát; hóa trị diệt tế bào hỏng để tủy tạo máu lại. Mô phỏng đơn giản hóa, không thay cho tư vấn y khoa. #khoahoc #8bit #pixelart #suckhoe #ungthumau",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 60.0,
+  "audio": {
+    "bgm_mood": "tense",
+    "bgm_file": null,
+    "bgm_volume": 0.8,
+    "sfx_volume": 1.0
+  },
+  "assets": {
+    "macro_clean": "frames/macro_clean.png",
+    "micro_clean": "frames/micro_clean.png"
+  },
+  "macro_config": {
+    "target_xy": [
+      135,
+      300
+    ],
+    "actor": "leukemia",
+    "zoom_target_norm": [
+      0.5,
+      0.625
+    ]
+  },
+  "micro_config": {},
+  "hud_events": [
+    {
+      "start": 4.2,
+      "end": 9.4,
+      "icon": "PLAY",
+      "text": "KHỎE MẠNH"
+    },
+    {
+      "start": 9.6,
+      "end": 14.9,
+      "icon": "FF",
+      "text": "ĐỘT BIẾN"
+    },
+    {
+      "start": 15.1,
+      "end": 20.4,
+      "icon": "FF",
+      "text": "VÀI TUẦN"
+    },
+    {
+      "start": 20.6,
+      "end": 24.4,
+      "icon": "FF",
+      "text": "VÀI THÁNG"
+    },
+    {
+      "start": 32.2,
+      "end": 37.4,
+      "icon": "PLAY",
+      "text": "TUẦN 1"
+    },
+    {
+      "start": 37.6,
+      "end": 42.9,
+      "icon": "FF",
+      "text": "TUẦN 2"
+    },
+    {
+      "start": 43.1,
+      "end": 48.4,
+      "icon": "FF",
+      "text": "TUẦN 4"
+    },
+    {
+      "start": 48.6,
+      "end": 52.4,
+      "icon": "FF",
+      "text": "VÀI THÁNG"
+    }
+  ],
+  "callouts": [
+    {
+      "start": 1.0,
+      "end": 3.4,
+      "text": "TỦY XƯƠNG",
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 22
+    },
+    {
+      "start": 4.5,
+      "end": 6.9,
+      "text": "TẾ BÀO GỐC TẠO MÁU",
+      "anchor": [
+        0.5,
+        0.57
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "text": "SINH RA TẾ BÀO MÁU",
+      "anchor": [
+        0.62,
+        0.29
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 10.0,
+      "end": 12.3,
+      "text": "ĐỘT BIẾN ADN",
+      "anchor": [
+        0.352,
+        0.625
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 12.4,
+      "end": 14.9,
+      "text": "BẠCH CẦU NON HỎNG",
+      "anchor": [
+        0.352,
+        0.625
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 15.6,
+      "end": 17.9,
+      "text": "NHÂN LÊN KHÔNG NGỪNG",
+      "anchor": [
+        0.33,
+        0.64
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 18.0,
+      "end": 20.2,
+      "text": "LẤN ÁT TẾ BÀO LÀNH",
+      "anchor": [
+        0.5,
+        0.595
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 20.6,
+      "end": 22.3,
+      "text": "TRÀN VÀO MÁU",
+      "anchor": [
+        0.55,
+        0.29
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 22.4,
+      "end": 24.0,
+      "text": "THIẾU HỒNG CẦU",
+      "anchor": [
+        0.7,
+        0.29
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 24.7,
+      "end": 26.2,
+      "text": "MỆT, SỐT, BẦM TÍM",
+      "anchor": [
+        0.31,
+        0.375
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 26.3,
+      "end": 27.9,
+      "text": "CẦN ĐI KHÁM SỚM",
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 28.6,
+      "end": 31.4,
+      "text": "XÉT NGHIỆM TỦY XƯƠNG",
+      "anchor": [
+        0.5,
+        0.62
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 32.5,
+      "end": 34.9,
+      "text": "HÓA TRỊ",
+      "anchor": [
+        0.3,
+        0.3
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 35.0,
+      "end": 37.4,
+      "text": "THUỐC VÀO TỦY XƯƠNG",
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 38.0,
+      "end": 40.4,
+      "text": "DIỆT TẾ BÀO HỎNG",
+      "anchor": [
+        0.35,
+        0.62
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 40.5,
+      "end": 42.9,
+      "text": "CÓ TÁC DỤNG PHỤ",
+      "anchor": [
+        0.5,
+        0.57
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 43.6,
+      "end": 45.9,
+      "text": "LUI BỆNH",
+      "anchor": [
+        0.4,
+        0.65
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 46.0,
+      "end": 48.2,
+      "text": "TỦY TẠO MÁU LẠI",
+      "anchor": [
+        0.5,
+        0.59
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 48.6,
+      "end": 51.9,
+      "text": "MÁU KHỎE LẠI",
+      "anchor": [
+        0.6,
+        0.29
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 53.3,
+      "end": 56.2,
+      "text": "THEO DÕI LÂU DÀI",
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 56.3,
+      "end": 59.8,
+      "text": "KHÁM SỚM, CHỮA SỚM",
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "label_pos": [
+        0.06,
+        0.08
+      ],
+      "type_speed": 24
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 1.0,
+      "type": "sting",
+      "duration": 0.25
+    },
+    {
+      "time": 1.4,
+      "type": "swell",
+      "duration": 1.8
+    },
+    {
+      "time": 3.8,
+      "type": "zoom_in",
+      "duration": 0.45
+    },
+    {
+      "time": 4.5,
+      "type": "pump",
+      "duration": 4.5
+    },
+    {
+      "time": 9.8,
+      "type": "sting",
+      "duration": 0.3
+    },
+    {
+      "time": 10.0,
+      "type": "bonk",
+      "duration": 0.2
+    },
+    {
+      "time": 12.2,
+      "type": "bonk",
+      "duration": 0.15
+    },
+    {
+      "time": 13.4,
+      "type": "bonk",
+      "duration": 0.15
+    },
+    {
+      "time": 14.6,
+      "type": "bonk",
+      "duration": 0.15
+    },
+    {
+      "time": 15.8,
+      "type": "swell",
+      "duration": 1.6
+    },
+    {
+      "time": 17.0,
+      "type": "swell",
+      "duration": 1.6
+    },
+    {
+      "time": 18.2,
+      "type": "buzz",
+      "duration": 1.5
+    },
+    {
+      "time": 20.6,
+      "type": "drain",
+      "duration": 3.0
+    },
+    {
+      "time": 24.1,
+      "type": "zoom_out",
+      "duration": 0.45
+    },
+    {
+      "time": 24.8,
+      "type": "sting",
+      "duration": 0.25
+    },
+    {
+      "time": 28.3,
+      "type": "scrape",
+      "duration": 0.9
+    },
+    {
+      "time": 29.4,
+      "type": "pump",
+      "duration": 1.2
+    },
+    {
+      "time": 31.8,
+      "type": "zoom_in",
+      "duration": 0.45
+    },
+    {
+      "time": 33.0,
+      "type": "drain",
+      "duration": 2.5
+    },
+    {
+      "time": 37.8,
+      "type": "chomp_seq",
+      "duration": 3.5
+    },
+    {
+      "time": 41.4,
+      "type": "chomp_seq",
+      "duration": 3.0
+    },
+    {
+      "time": 45.5,
+      "type": "swell",
+      "duration": 1.8
+    },
+    {
+      "time": 48.6,
+      "type": "pump",
+      "duration": 3.0
+    },
+    {
+      "time": 52.1,
+      "type": "zoom_out",
+      "duration": 0.45
+    },
+    {
+      "time": 53.3,
+      "type": "healed_chime",
+      "duration": 1.5
+    }
+  ]
+}

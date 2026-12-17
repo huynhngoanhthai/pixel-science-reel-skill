@@ -1,0 +1,49 @@
+{
+  "topic": "Trà bí đao",
+  "slug": "melon_tea",
+  "mechanism": "melon_tea",
+  "caption": "Cách nấu trà bí đao truyền thống: bí đao cả vỏ + đường nâu, lửa nhỏ nhiều giờ, lọc bã, pha đá. #tràbíđao #nấuăn #8bit #pixelart #giảinhiệt",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 28.0,
+  "audio": { "bgm_mood": "warm", "bgm_file": null, "bgm_volume": 0.85, "sfx_volume": 1.0 },
+  "assets": { "macro_clean": "frames/macro_clean.png", "micro_clean": "frames/micro_clean.png" },
+  "macro_config": { "target_xy": [135, 350], "actor": "melon_tea", "zoom_target_norm": [0.5, 0.73] },
+  "micro_config": {},
+  "hud_events": [
+    { "start": 4.2, "end": 9.4, "icon": "PLAY", "text": "SƠ CHẾ" },
+    { "start": 9.6, "end": 14.9, "icon": "FF", "text": "1 GIỜ" },
+    { "start": 15.1, "end": 20.4, "icon": "FF", "text": "3 GIỜ" },
+    { "start": 20.6, "end": 24.4, "icon": "PLAY", "text": "LỌC" }
+  ],
+  "callouts": [
+    { "start": 1.0, "end": 3.4, "text": "CẮT BÍ CẢ VỎ", "anchor": [0.5, 0.72], "label_pos": [0.28, 0.48], "type_speed": 20 },
+    { "start": 4.5, "end": 6.4, "text": "BÍ ĐAO VÀO NỒI", "anchor": [0.356, 0.758], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 6.6, "end": 9.4, "text": "THÊM ĐƯỜNG NÂU", "anchor": [0.5, 0.671], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 10.0, "end": 12.4, "text": "BÍ TỰ NHẢ NƯỚC", "anchor": [0.296, 0.708], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 12.5, "end": 14.8, "text": "LỬA NHỎ LIU RIU", "anchor": [0.33, 0.817], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 15.6, "end": 17.9, "text": "NẤU CÔ ĐẶC", "anchor": [0.78, 0.57], "label_pos": [0.06, 0.10], "type_speed": 24 },
+    { "start": 18.0, "end": 20.2, "text": "ĐƯỜNG NGẢ MÀU NÂU", "anchor": [0.22, 0.7175], "label_pos": [0.06, 0.10], "type_speed": 24 },
+    { "start": 20.9, "end": 22.4, "text": "VỚT BỎ BÃ BÍ", "anchor": [0.2, 0.71], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 22.6, "end": 24.2, "text": "CÒN NƯỚC CỐT", "anchor": [0.5, 0.72], "label_pos": [0.06, 0.10], "type_speed": 26 },
+    { "start": 25.3, "end": 27.8, "text": "PHA ĐÁ LÀ UỐNG", "anchor": [0.45, 0.70], "label_pos": [0.24, 0.48], "type_speed": 18 }
+  ],
+  "sfx_events": [
+    { "time": 0.75, "type": "bonk", "duration": 0.15 },
+    { "time": 1.11, "type": "bonk", "duration": 0.15 },
+    { "time": 1.47, "type": "bonk", "duration": 0.15 },
+    { "time": 1.83, "type": "bonk", "duration": 0.15 },
+    { "time": 2.19, "type": "bonk", "duration": 0.15 },
+    { "time": 3.8, "type": "zoom_in", "duration": 0.45 },
+    { "time": 4.5, "type": "typewriter", "duration": 0.6 },
+    { "time": 6.6, "type": "scrape", "duration": 2.0 },
+    { "time": 9.6, "type": "swell", "duration": 1.8 },
+    { "time": 10.0, "type": "pump", "duration": 4.5 },
+    { "time": 15.2, "type": "drain", "duration": 4.8 },
+    { "time": 20.9, "type": "typewriter", "duration": 0.6 },
+    { "time": 22.4, "type": "swell", "duration": 1.2 },
+    { "time": 24.1, "type": "zoom_out", "duration": 0.45 },
+    { "time": 25.3, "type": "healed_chime", "duration": 1.5 }
+  ]
+}

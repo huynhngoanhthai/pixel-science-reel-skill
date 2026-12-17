@@ -1,0 +1,47 @@
+{
+  "topic": "Vết thương lành lại",
+  "slug": "wound_healing",
+  "mechanism": "wound",
+  "caption": "Cơ thể tự chữa lành vết thương như thế nào? Cầm máu, diệt khuẩn, mọc mô mới, lên da non. #khoahoc #8bit #pixelart #suckhoe #vetthuong",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 28.0,
+  "audio": { "bgm_mood": "curious", "bgm_file": null, "bgm_volume": 0.85, "sfx_volume": 1.0 },
+  "assets": { "macro_clean": "frames/macro_clean.png", "micro_clean": "frames/micro_clean.png" },
+  "macro_config": { "target_xy": [135, 300], "actor": "cut", "zoom_target_norm": [0.5, 0.625] },
+  "micro_config": { "epidermis_y": 120, "capillary_y_base": 250 },
+  "hud_events": [
+    { "start": 4.2, "end": 9.4, "icon": "PLAY", "text": "10 PHÚT" },
+    { "start": 9.6, "end": 14.9, "icon": "FF", "text": "NGÀY 2" },
+    { "start": 15.1, "end": 20.4, "icon": "FF", "text": "NGÀY 7" },
+    { "start": 20.6, "end": 24.4, "icon": "FF", "text": "NGÀY 14" }
+  ],
+  "callouts": [
+    { "start": 1.0, "end": 3.4, "text": "BỊ ĐỨT TAY", "anchor": [0.46, 0.62], "label_pos": [0.06, 0.08], "type_speed": 22 },
+    { "start": 4.5, "end": 6.9, "text": "MẠCH MÁU BỊ ĐỨT", "anchor": [0.37, 0.521], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 7.0, "end": 9.4, "text": "TIỂU CẦU ĐÔNG MÁU", "anchor": [0.5, 0.4], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 10.0, "end": 12.0, "text": "VI KHUẨN XÂM NHẬP", "anchor": [0.5, 0.26], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 12.1, "end": 14.8, "text": "BẠCH CẦU ĂN VI KHUẨN", "anchor": [0.6, 0.27], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 15.6, "end": 17.9, "text": "MỌC MÔ MỚI", "anchor": [0.5, 0.6], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 18.0, "end": 20.2, "text": "DA BÒ VÀO LẤP KÍN", "anchor": [0.42, 0.25], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 20.6, "end": 22.4, "text": "MẠCH MÁU NỐI LẠI", "anchor": [0.5, 0.521], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 22.5, "end": 24.0, "text": "VẢY BONG RA", "anchor": [0.5, 0.2], "label_pos": [0.06, 0.1], "type_speed": 26 },
+    { "start": 25.3, "end": 27.8, "text": "VẾT THƯƠNG ĐÃ LÀNH", "anchor": [0.46, 0.62], "label_pos": [0.06, 0.08], "type_speed": 20 }
+  ],
+  "sfx_events": [
+    { "time": 0.3, "type": "scrape", "duration": 0.7 },
+    { "time": 1.0, "type": "sting", "duration": 0.25 },
+    { "time": 3.8, "type": "zoom_in", "duration": 0.45 },
+    { "time": 4.2, "type": "pump", "duration": 2.6 },
+    { "time": 7.0, "type": "swell", "duration": 1.8 },
+    { "time": 9.7, "type": "buzz", "duration": 1.0 },
+    { "time": 11.8, "type": "chomp_seq", "duration": 3.0 },
+    { "time": 15.4, "type": "swell", "duration": 2.0 },
+    { "time": 18.0, "type": "typewriter", "duration": 0.6 },
+    { "time": 20.7, "type": "drain", "duration": 1.6 },
+    { "time": 22.3, "type": "bonk", "duration": 0.2 },
+    { "time": 24.1, "type": "zoom_out", "duration": 0.45 },
+    { "time": 25.3, "type": "healed_chime", "duration": 1.5 }
+  ]
+}

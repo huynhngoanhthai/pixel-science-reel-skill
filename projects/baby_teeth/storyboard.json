@@ -1,0 +1,257 @@
+{
+  "topic": "Thay răng sữa",
+  "slug": "baby_teeth",
+  "mechanism": "tooth",
+  "caption": "Vì sao răng sữa rụng và răng mới mọc? #khoahoc #8bit #rangsua #nhakhoa #giaitri",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 28.0,
+  "audio": {
+    "bgm_mood": "warm",
+    "bgm_file": null,
+    "bgm_volume": 0.85,
+    "sfx_volume": 1.0
+  },
+  "assets": {
+    "macro_clean": "frames/macro_clean.png",
+    "micro_clean": "frames/micro_clean.png"
+  },
+  "macro_config": {
+    "target_xy": [
+      135,
+      322
+    ],
+    "actor": "baby_tooth",
+    "tooth_w": 16,
+    "zoom_target_norm": [
+      0.5,
+      0.66
+    ]
+  },
+  "micro_config": {
+    "gum_y": 130,
+    "tooth_x": 135
+  },
+  "hud_events": [
+    {
+      "start": 4.2,
+      "end": 9.4,
+      "icon": "PLAY",
+      "text": "TUỔI 6"
+    },
+    {
+      "start": 9.6,
+      "end": 14.9,
+      "icon": "FF",
+      "text": "1 THÁNG"
+    },
+    {
+      "start": 15.1,
+      "end": 20.4,
+      "icon": "FF",
+      "text": "3 THÁNG"
+    },
+    {
+      "start": 20.6,
+      "end": 24.4,
+      "icon": "FF",
+      "text": "6 THÁNG"
+    }
+  ],
+  "callouts": [
+    {
+      "start": 1.0,
+      "end": 3.4,
+      "text": "RĂNG LUNG LAY",
+      "anchor": [
+        0.5,
+        0.64
+      ],
+      "label_pos": [
+        0.33,
+        0.48
+      ],
+      "type_speed": 22
+    },
+    {
+      "start": 4.5,
+      "end": 6.9,
+      "text": "RĂNG SỮA",
+      "anchor": [
+        0.42,
+        0.23
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "text": "RĂNG VĨNH VIỄN CHỜ",
+      "anchor": [
+        0.4,
+        0.64
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 10.0,
+      "end": 12.4,
+      "text": "RĂNG MỚI ĐẨY LÊN",
+      "anchor": [
+        0.41,
+        0.555
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 12.5,
+      "end": 14.8,
+      "text": "ÁP LỰC GỌI TẾ BÀO",
+      "anchor": [
+        0.45,
+        0.467
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 15.6,
+      "end": 20.2,
+      "text": "TẾ BÀO ĂN CHÂN RĂNG",
+      "anchor": [
+        0.38,
+        0.36
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 24
+    },
+    {
+      "start": 20.7,
+      "end": 22.0,
+      "text": "RĂNG SỮA LỎNG RA",
+      "anchor": [
+        0.42,
+        0.23
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 22.4,
+      "end": 24.2,
+      "text": "RĂNG MỚI MỌC LÊN",
+      "anchor": [
+        0.41,
+        0.26
+      ],
+      "label_pos": [
+        0.06,
+        0.1
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 25.3,
+      "end": 27.8,
+      "text": "RĂNG MỚI",
+      "anchor": [
+        0.5,
+        0.64
+      ],
+      "label_pos": [
+        0.36,
+        0.48
+      ],
+      "type_speed": 18
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 0.6,
+      "type": "scrape",
+      "duration": 2.6
+    },
+    {
+      "time": 3.8,
+      "type": "zoom_in",
+      "duration": 0.45
+    },
+    {
+      "time": 4.5,
+      "type": "typewriter",
+      "duration": 0.6
+    },
+    {
+      "time": 7.0,
+      "type": "typewriter",
+      "duration": 0.7
+    },
+    {
+      "time": 9.6,
+      "type": "swell",
+      "duration": 1.8
+    },
+    {
+      "time": 10.0,
+      "type": "typewriter",
+      "duration": 0.8
+    },
+    {
+      "time": 12.5,
+      "type": "pump",
+      "duration": 2.2
+    },
+    {
+      "time": 15.2,
+      "type": "chomp_seq",
+      "duration": 4.8
+    },
+    {
+      "time": 20.6,
+      "type": "scrape",
+      "duration": 1.2
+    },
+    {
+      "time": 21.8,
+      "type": "bonk",
+      "duration": 0.3
+    },
+    {
+      "time": 22.2,
+      "type": "swell",
+      "duration": 1.6
+    },
+    {
+      "time": 24.1,
+      "type": "zoom_out",
+      "duration": 0.45
+    },
+    {
+      "time": 25.3,
+      "type": "healed_chime",
+      "duration": 1.5
+    }
+  ]
+}
