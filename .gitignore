@@ -1,7 +1,7 @@
 # Pilot scratch & generated media outputs
 pilot_mosquito/
 **/build/
-*.mp4
+
 !docs/demo_mosquito_bite.mp4
 *.wav
 __pycache__/
