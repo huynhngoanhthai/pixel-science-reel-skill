@@ -11,10 +11,11 @@ description: >-
 
 # Pixel Science Reel Production Skill
 
-Produce viral, language-agnostic **16-bit SNES/GBA pixel-art everyday science & medical explainer Reels** (1080×1920, 30fps, 25–33s) inspired by `@8bit_sciences`.
+Produce viral **16-bit SNES/GBA pixel-art everyday science & medical explainer Reels** (1080×1920, 30fps, 25–33s) inspired by `@8bit_sciences`.
 
 ## Core Winning Formula (Never Break These Rules)
-1. **Zero Voiceover, Zero Intro Card, Zero Cover Text**: 100% visual storytelling + ultra-concise 1–4 word uppercase pixel callouts + retro 8-bit audio → globally shareable across every language.
+1. **Zero Voiceover, Zero Intro Card, Zero Cover Text**: 100% visual storytelling + ultra-concise uppercase pixel callouts + retro 8-bit audio.
+   **All on-screen text MUST be Vietnamese with full diacritics** (callouts, HUD, caption), e.g. `TẾ BÀO SẮC TỐ`, `▶▶ 3 THÁNG`. The pixel font composes every Vietnamese mark (sắc, huyền, hỏi, ngã, nặng, ^, ˘, horn, Đ). Keep labels ≤ 20 characters so they fit the frame.
 2. **Strict 4-Act Narrative Arc (25–33s)**:
    - **Act 1 — Macro Hook (0–4s)**: Instantly relatable everyday injury/sensation on a human body part (outdoor pixel meadow/scene or dark blueprint grid). No title card.
    - **Act 2 — Micro Mechanism (4–15s)**: Zoom into a pure-black-top 16-bit anatomical cross-section (`▶ SLOW` → `▶▶ 10 MIN`) showing *why* the symptom happens (piercing, compression, shearing, fluid/venom release, swelling).
@@ -33,6 +34,13 @@ Pick a relatable everyday body phenomenon (see `references/topic_bank.md`) and c
 - `impact` — Blunt trauma & hematoma (head bump, jammed finger, shin bruise)
 - `friction` — Shear / thermal blister (shoe blister, sunburn, minor burn)
 - `internal` — Internal vascular / muscular spasm (muscle cramp, nosebleed, hiccups)
+- `tooth` — Baby tooth replacement: adult tooth rises, odontoclasts dissolve the baby root, baby tooth pops out, adult incisor erupts (use `actor: baby_tooth` and the tooth plate prompts)
+- `gray_hair` — Hair turning gray: melanocytes feed melanin into the growing shaft, H2O2 builds up, melanocytes die, new hair grows white (`actor: gray_hair`)
+- `melon_tea` — Cooking process, not anatomy: winter melon cubes + brown sugar in a pot, melon releases water, slow simmer darkens the syrup, strain, iced glass (`actor: melon_tea`)
+- `wound` — Cut healing: bleeding, platelets + fibrin clot and scab, white cells eat bacteria, fibroblasts + new vessels fill the gap, skin closes, scab falls off (`actor: cut`)
+- `leukemia` — Disease onset, not healing: marrow stem cell makes normal blood cells, a DNA error creates a blast that doubles out of control, crowds the marrow and spills into the blood; ending shows symptoms + "see a doctor" (`actor: leukemia`)
+
+No AI image generator? Draw the two base plates in code with `scripts/plate_kit.py` (dithered ramps, ellipses, outlines); see `projects/*/make_plates.py` for examples.
 
 Create a new project directory, e.g. `projects/<slug>/` with `frames/`, `clips/` (optional), and `build/`.
 
@@ -45,11 +53,11 @@ Use `image-generator` (or any 16-bit image generator) with the locked templates 
 
 ### Step 3: Author `storyboard.json`
 Follow `references/storyboard_schema.md` to configure:
-- `topic`, `slug`, `mechanism` (`puncture` | `impact` | `friction` | `internal`)
+- `topic`, `slug`, `mechanism` (`puncture` | `impact` | `friction` | `internal` | `tooth` | `gray_hair` | `melon_tea` | `wound` | `leukemia`)
 - `bgm_mood` (`curious` | `tense` | `warm`) or optional `bgm_file` (external `.mp3`/`.wav` track automatically ducked and mixed with 8-bit SFX!)
 - `macro_config` & `micro_config` (exact coordinates, particle colors, swelling amplitude, macrophage count, lymph vessel x-position)
 - `hud_events` (`▶ SLOW`, `▶▶ 5 MIN`, `▶▶ 12 HR`, `▶▶ DAY 2`)
-- `callouts` (staggered 1–4 word uppercase labels so leader lines NEVER cross over another text block)
+- `callouts` (staggered short Vietnamese labels so leader lines NEVER cross over another text block)
 - `sfx_events` (timestamped 8-bit foley cues)
 
 ### Step 4: Render 30fps Full-Dynamic Reel & Mix Audio

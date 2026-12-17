@@ -16,7 +16,8 @@ An end-to-end **Antigravity Agent Skill** for producing viral, language-agnostic
 ## Why This Pipeline Works
 * **Pixel-Locked Consistency**: Uses 2 spotless 16-bit base plates (`macro_clean.png` + `micro_clean.png`) so hair follicles, capillaries, fat cells, and backgrounds never drift or melt.
 * **True 30fps Procedural Pixel Animation**: Native `270×480` pixel canvas integer-upscaled 4× (`Image.NEAREST`) to `1080×1920`—every red blood cell, saliva droplet, bulging epidermis dome, hunting macrophage, and draining lymph bubble stays razor-sharp.
-* **4 Built-In Mechanism Presets**: `puncture` (bites/stings/splinters), `impact` (head bumps/bruises), `friction` (blisters/burns), and `internal` (cramps/congestion)—all driven cleanly by `storyboard.json`.
+* **9 Built-In Mechanism Presets**: `puncture` (bites/stings/splinters), `impact` (head bumps/bruises), `friction` (blisters/burns), `internal` (cramps/congestion), `tooth` (baby teeth falling out), `gray_hair` (hair turning gray), `melon_tea` (cooking winter melon tea), `wound` (cuts healing), and `leukemia` (how leukemia starts)
+* **Vietnamese On-Screen Text**: the pixel font renders full Vietnamese diacritics; all callouts/HUD must be Vietnamese—all driven cleanly by `storyboard.json`.
 * **Hybrid AI Video Ready**: Drop optional Google Flow / Veo / Kling clips into `clips/shot_01.mp4` or `clips/shot_06.mp4` and the engine seamlessly blends them into the exact same pixel HUD, leader line, and 8-bit audio pipeline.
 * **5-Channel 8-bit Chiptune BGM + Foley SFX**: Includes 3 built-in retro chiptune moods (`curious`, `tense`, `warm`) + an external `bgm_file` slot with automatic SFX ducking.
 * **Automated Visual QA & Publishing Copy**: Extracts a 6-panel contact sheet and generates ready-to-post `publish.txt`.

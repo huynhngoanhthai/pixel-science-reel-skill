@@ -41,6 +41,27 @@ Strict constraints: Completely clean resting anatomy—NO needle, NO venom, NO s
 
 ---
 
+## 2b. Tooth Plates (`mechanism: tooth`)
+
+Macro (`frames/macro_clean.png`):
+```text
+9:16 vertical portrait 16-bit SNES/GBA retro pixel art illustration. Crisp pixel clusters, clean dark outlines.
+Background: dark teal-black retro blueprint grid (#081418 with faint #133038 grid lines).
+Subject: extreme close-up of a smiling 6-year-old child's wide open mouth, centered in the lower-middle of the frame, upper and lower rows of small white baby teeth clearly visible, with ONE EMPTY GAP in the middle of the LOWER front teeth showing pink gum (no tooth in the gap).
+Strict constraints: ZERO text, ZERO letters, ZERO numbers, ZERO arrows, ZERO UI/HUD overlays, ZERO watermarks.
+```
+
+Micro (`frames/micro_clean.png`) — the engine draws both teeth, so the plate must have NO teeth:
+```text
+9:16 vertical portrait 16-bit SNES/GBA retro pixel art anatomical cross-section of a lower jaw. Crisp pixels, rich dithering, flat horizontal layers.
+Exact layout (top to bottom):
+- Top 27%: solid pure black void (#000000).
+- 27% to 37%: flat horizontal pink gum layer with a light pink top edge, across the full width.
+- 37% to 87%: cream/beige spongy jaw bone with subtle darker dithered pores.
+- 87% to 100%: dark crimson tissue.
+Strict constraints: NO teeth, NO roots, NO cells, NO text, NO labels, NO arrows, NO UI overlays. Pure clean layers only.
+```
+
 ## 3. Optional Google Flow (Veo 3.1) Frames-to-Video Prompt Template (Hybrid Mode)
 
 Use when you want AI-generated motion for a complex macro hook or custom transition (`clips/shot_01.mp4`):

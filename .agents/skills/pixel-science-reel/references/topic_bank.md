@@ -36,3 +36,8 @@ All topics follow the proven `@8bit_sciences` hook formula: **instant physical e
 | 30 | Nettle Sting | `How Stinging Nettles Work #animation #science #medical #8bit #plants` | `puncture` | Forest trail + hand |
 | 31 | Jellyfish Sting | `How Jellyfish Stings Work #animation #science #medical #8bit #jellyfish` | `puncture` | Pixel ocean + leg |
 | 32 | Muscle Soreness (DOMS) | `How Sore Muscles Grow Stronger #animation #science #medical #8bit #fitness` | `internal` | Gym + bicep |
+| 33 | Losing Baby Teeth | `How Baby Teeth Fall Out #animation #science #medical #8bit #teeth #dental` | `tooth` | Dark blueprint + kid smile with gap |
+| 34 | Gray Hair | `Vì sao tóc bạc? #khoahoc #8bit #tocbac` | `gray_hair` | Dark hair close-up + follicle cutaway |
+| 35 | Winter Melon Tea | `Cách nấu trà bí đao #tràbíđao #8bit` | `melon_tea` | Kitchen counter + pot cutaway |
+| 36 | Wound Healing | `Vết thương lành thế nào? #khoahoc #8bit` | `wound` | Forearm close-up + skin cutaway |
+| 37 | Leukemia | `Bệnh máu trắng hình thành thế nào? #khoahoc #8bit` | `leukemia` | See-through thigh + marrow cutaway |
